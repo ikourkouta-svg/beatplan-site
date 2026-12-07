@@ -61,14 +61,15 @@ Terms page (last updated 1 September 2026):
 
 ## Company facts
 
-- Beatplan is a product of MRX Consulting OÜ, Estonia (registry code 16378539, VAT EE102459944), Tornimäe tn 5, 10145 Tallinn, Estonia. One company; Beatplan is a brand of it.
-- Founder: Ioannis (John) Kourkoutas.
+- Beatplan is a brand of MRX Consulting OÜ, Estonia (registry code 16378539, VAT EE102459944), Tornimäe tn 5, 10145 Tallinn, Estonia, registered 30 November 2021. One company; Beatplan is not a separate company.
+- Founder: Ioannis (John) Kourkoutas, Founder.
 - Launched: 2026.
 - Data: held in the EU, on Supabase infrastructure in Frankfurt. Estonian law applies.
 - Third parties named in the Privacy page: Supabase (hosting), Google Gemini (answers questions, reads uploaded reports, only when a person asks), Resend (email), Stripe (payment), GitHub (static files). No tracking, no advertising pixels.
 - Data ownership: customer data belongs to the customer, exports to spreadsheet from inside the app with no exit fee, not used to train models, not sold. Deleted within 30 days on request.
 - Contact: hello@beatplan.io.
 - Invoicing: by invoice; local invoicing and mobile money available in some markets (ask).
+- Not to be confused with: the LinkedIn page linkedin.com/company/beatplan, which belongs to someone else. The MRX Group is the brand family of MRX Consulting OÜ; it is not MRX Group Pty Ltd and not Marex.
 
 ## Proof
 
@@ -104,6 +105,7 @@ Terms page (last updated 1 September 2026):
 - Understand Beatplan in 2 minutes: https://beatplan.io/video/ (Greek: https://beatplan.io/el/video/)
 - Privacy: https://beatplan.io/privacy/
 - Terms: https://beatplan.io/terms/
+- Facts: https://beatplan.io/facts/ (Greek: https://beatplan.io/el/facts/)
 
 ## Profiles elsewhere
 
