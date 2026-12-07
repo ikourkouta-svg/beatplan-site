@@ -13,7 +13,7 @@ Each person gets a morning list with the reason attached, by email and in the ap
 
 It works offline and installs onto a phone from the browser. There is no pipeline, no deal stages and nothing to fill in before it works. It can refuse to push a product that is short, near expiry, reserved, or priced below cost. Discounts remain the owner's decision.
 
-It is built around each business, then priced per company. Everything starts with a free assessment.
+It is built around each business, then priced per company. Everything starts with an assessment.
 
 ## Who it is for / who it is not for
 
@@ -93,7 +93,7 @@ Terms page (last updated 1 September 2026):
 
 **Is it only for sales?** No. The same engine runs operations, purchasing, credit control and service.
 
-**How does it start and what does it cost?** A free written or live assessment, then a quote: a build fee and a flat monthly fee.
+**How does it start and what does it cost?** A written or live assessment, then a quote: a build fee and a flat monthly fee.
 
 ## Key pages
 
