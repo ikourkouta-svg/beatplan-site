@@ -13,7 +13,7 @@ Beatplan is a system of action rather than a system of record. It stays alongsid
 
 ## Get started
 
-- [Book an assessment](https://beatplan.io/assessment/): the assessment costs nothing and commits you to nothing ([Greek](https://beatplan.io/el/assessment/))
+- [Book an assessment](https://beatplan.io/assessment/): the assessment commits you to nothing ([Greek](https://beatplan.io/el/assessment/))
 - [Assessment questionnaire](https://beatplan.io/questionnaire/): twelve questions, a written assessment sent by email ([Greek](https://beatplan.io/el/questionnaire/))
 
 ## Policies
